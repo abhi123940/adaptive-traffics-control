@@ -1,0 +1,3 @@
+Checked data/sample_input.csv: 20 rows, 9 columns
+STEP 1 DATA CHECK FAILED
+  - TRF-005: queue_ns=-3 outside [0, 60]
