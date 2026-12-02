@@ -1,0 +1,5 @@
+split,method,mae,rmse,r2
+validation,Fixed-time baseline,9.1316,11.2084,-0.0
+validation,ANN,1.4708,1.933,0.9703
+test,Fixed-time baseline,9.58,11.7588,-0.0002
+test,ANN,1.4217,1.8763,0.9745

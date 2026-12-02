@@ -1,0 +1,35 @@
+{
+  "baseline": "fixed green = mean of training labels",
+  "fixed_green_s": 41.165,
+  "rows": [
+    {
+      "split": "validation",
+      "method": "Fixed-time baseline",
+      "mae": 9.1316,
+      "rmse": 11.2084,
+      "r2": -0.0
+    },
+    {
+      "split": "validation",
+      "method": "ANN",
+      "mae": 1.4708,
+      "rmse": 1.933,
+      "r2": 0.9703
+    },
+    {
+      "split": "test",
+      "method": "Fixed-time baseline",
+      "mae": 9.58,
+      "rmse": 11.7588,
+      "r2": -0.0002
+    },
+    {
+      "split": "test",
+      "method": "ANN",
+      "mae": 1.4217,
+      "rmse": 1.8763,
+      "r2": 0.9745
+    }
+  ],
+  "test_mae_improvement_pct": 85.2
+}
