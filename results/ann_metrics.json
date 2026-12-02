@@ -1,0 +1,15 @@
+{
+  "model": "StandardScaler + MLPRegressor(32,16)",
+  "seed": 42,
+  "iterations": 621,
+  "validation": {
+    "mae": 1.4708,
+    "rmse": 1.933,
+    "r2": 0.9703
+  },
+  "test": {
+    "mae": 1.4216,
+    "rmse": 1.8763,
+    "r2": 0.9745
+  }
+}
