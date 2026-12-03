@@ -49,12 +49,12 @@ A heavy NS queue (35 vehicles NS, 4 EW) gave about 64 s of NS green; the mirrore
 
 | Member | Contribution |
 |--------|--------------|
-| Member B | `train_ann.py`, architecture choice |
-| Member C | Notebook figures and sanity checks |
-| Member A | Prediction-file format and review |
-| Member D | This documentation |
+| Pranshu | `train_ann.py`, architecture choice |
+| Sagar | Notebook figures and sanity checks |
+| Team Leader | Prediction-file format and review |
+| Prem | This documentation |
 
-> Replace with real names and real contributions before submitting.
+> Contributions are a draft assignment; the team should confirm them before submitting.
 
 ## Git actions for this step
 
