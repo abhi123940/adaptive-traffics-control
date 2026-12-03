@@ -4,6 +4,17 @@ An ANN-based controller that recommends how long the North-South phase of a four
 
 Built step by step following the GitHub Capstone guides (Steps 1-6).
 
+## Team
+
+| Member | Role |
+|--------|------|
+| Team Leader | Leader |
+| Pranshu | Member |
+| Sagar | Member |
+| Prem | Member |
+
+Per-step contributions are listed at the end of each `docs/STEP-N.md`.
+
 ## Project steps
 
 | Step | Branch | What it adds |

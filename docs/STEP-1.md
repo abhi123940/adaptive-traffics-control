@@ -33,10 +33,10 @@ Reference ideas: F. V. Webster, *Traffic Signal Settings*, Road Research Technic
 
 | Member | Role | Responsibilities |
 |--------|------|------------------|
-| Member A | Data lead | Dataset, data dictionary, `validate_data.py`, Step 2 notebook |
-| Member B | Model lead | ANN training (`train_ann.py`), Step 3 documentation |
-| Member C | Evaluation lead | Baseline, `compare_baseline.py`, comparison figure, Step 4 |
-| Member D | Product and test lead | Application (Step 5), test plan and report (Step 6) |
+| Team Leader | Data lead | Dataset, data dictionary, `validate_data.py`, Step 2 notebook |
+| Pranshu | Model lead | ANN training (`train_ann.py`), Step 3 documentation |
+| Sagar | Evaluation lead | Baseline, `compare_baseline.py`, comparison figure, Step 4 |
+| Prem | Product and test lead | Application (Step 5), test plan and report (Step 6) |
 | All | Version control | Branches, meaningful commits, push, portal submissions |
 
 ## 4. Success criteria
