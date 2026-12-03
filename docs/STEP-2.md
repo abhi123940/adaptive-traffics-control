@@ -41,9 +41,9 @@ The split is reproducible (fixed seed) and the validator must report no problems
 
 | Member | Contribution |
 |--------|--------------|
-| Member A | Generator and validator |
-| Member B | Split design and leakage checks |
-| Member C | Notebook and summary statistics |
-| Member D | Documentation |
+| Team Leader | Generator and validator |
+| Pranshu | Split design and leakage checks |
+| Sagar | Notebook and summary statistics |
+| Prem | Documentation |
 
-> Replace with real names and real contributions before submitting.
+> Contributions are a draft assignment; the team should confirm them before submitting.
