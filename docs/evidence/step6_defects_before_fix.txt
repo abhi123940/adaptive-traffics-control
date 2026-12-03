@@ -1,0 +1,15 @@
+Defects found while testing Step 5 (observed BEFORE the fix, branch step-6-testing)
+
+$ python src/app.py < /dev/null            # interactive mode, input ends early
+  File "src/app.py", line 154, in prompt_interactive
+    entered = input(f"{PROMPTS[field]}: ")
+EOFError: EOF when reading a line
+exit code: 1
+
+$ python src/app.py --csv empty.csv        # zero-byte CSV
+pandas.errors.EmptyDataError: No columns to parse from file
+exit code: 1
+
+$ python src/app.py --csv header_only.csv  # header row but no data rows
+KeyError: 'error'
+exit code: 1

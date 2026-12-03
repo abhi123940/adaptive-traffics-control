@@ -9,7 +9,7 @@ Three ways to use it, from the repository root:
 3. Batch CSV (many junction states):
      python src/app.py --csv input.csv --out recommendations.csv
 
-Exit codes: 0 ok, 2 invalid input, 3 model file missing or unreadable.
+Exit codes: 0 ok, 2 invalid input or unusable input file, 3 model file missing or unreadable.
 """
 import argparse
 import json
@@ -128,7 +128,14 @@ def format_plan(plan):
 
 def run_batch(model, csv_path, out_path):
     """Recommend for every row; invalid rows get an error message, not a crash."""
-    df = pd.read_csv(csv_path)
+    try:
+        df = pd.read_csv(csv_path)
+    except (pd.errors.EmptyDataError, pd.errors.ParserError, UnicodeDecodeError) as exc:
+        print(f"ERROR: input file could not be read as a CSV table ({exc}).")
+        return 2
+    if df.empty:
+        print(f"ERROR: input file has no data rows: {csv_path}")
+        return 2
     results = []
     for _, row in df.iterrows():
         values, errors = clean_inputs(row.to_dict())
@@ -147,11 +154,16 @@ def run_batch(model, csv_path, out_path):
 
 
 def prompt_interactive():
+    """Ask for every field. Returns None if the input ends before all are answered."""
     print("Adaptive Traffic Signal Controller - enter the current traffic state.")
     values = {}
     for field in FEATURES:
         while True:
-            entered = input(f"{PROMPTS[field]}: ")
+            try:
+                entered = input(f"{PROMPTS[field]}: ")
+            except (EOFError, KeyboardInterrupt):
+                print("\nERROR: input ended before all values were entered.")
+                return None
             parsed, errors = clean_inputs({**{f: 0 for f in FEATURES}, field: entered})
             if field in parsed and not [e for e in errors if e.startswith(field)]:
                 values[field] = parsed[field]
@@ -194,6 +206,8 @@ def main(argv=None):
                    "ped_call": args.ped_call, "rain": args.rain}
     if all(v is None for k, v in flag_values.items() if k not in ("ped_call", "rain")):
         values = prompt_interactive()
+        if values is None:
+            return 2
     else:
         values, errors = clean_inputs(flag_values)
         if errors:
