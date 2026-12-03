@@ -59,12 +59,12 @@ The behaviour before the fix is saved in `docs/evidence/step6_defects_before_fix
 
 | Member | Contribution |
 |--------|--------------|
-| Member A | Test plan, scenarios S01-S09 |
-| Member B | Automated tests for data and baseline |
-| Member C | Interactive and batch tests, defect fixes |
-| Member D | Report generator and this documentation |
+| Team Leader | Test plan, scenarios S01-S09 |
+| Pranshu | Automated tests for data and baseline |
+| Sagar | Interactive and batch tests, defect fixes |
+| Prem | Report generator and this documentation |
 
-> Replace with real names and real contributions before submitting.
+> Contributions are a draft assignment; the team should confirm them before submitting.
 
 ## Git actions
 
