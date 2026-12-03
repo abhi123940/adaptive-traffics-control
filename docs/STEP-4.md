@@ -48,12 +48,12 @@ Step 4 only establishes a fair benchmark. Step 5 connects the model to an input/
 
 | Member | Contribution |
 |--------|--------------|
-| Member C | `compare_baseline.py`, figure |
-| Member B | Alignment checks, review of ANN files |
-| Member A | Notebook |
-| Member D | This documentation, portal submission |
+| Sagar | `compare_baseline.py`, figure |
+| Pranshu | Alignment checks, review of ANN files |
+| Team Leader | Notebook |
+| Prem | This documentation, portal submission |
 
-> Replace with real names and real contributions before submitting.
+> Contributions are a draft assignment; the team should confirm them before submitting.
 
 ## Git actions
 
