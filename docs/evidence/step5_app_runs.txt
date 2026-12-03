@@ -1,0 +1,22 @@
+$ python src/app.py --queue-ns 35 --queue-ew 4 --arrival-ns 18 --arrival-ew 3 --hour 8
+=== Recommended signal plan ===
+North-South green : 63.7 s
+East-West green   : 26.3 s
+Cycle total       : 90 s
+Reason            : North-South is busier
+Fixed-time plan   : 41.2 s NS (for comparison)
+
+$ python src/app.py --queue-ns 4 --queue-ew 35 --arrival-ns 3 --arrival-ew 18 --hour 8 --ped-call 1
+=== Recommended signal plan ===
+North-South green : 22.8 s
+East-West green   : 67.2 s
+Cycle total       : 90 s
+Reason            : East-West is busier
+Fixed-time plan   : 41.2 s NS (for comparison)
+
+$ python src/app.py --queue-ns -5 --queue-ew abc --arrival-ns 10 --arrival-ew 10 --hour 25
+ERROR: invalid input
+  - hour: 25 is outside the allowed range 0-23
+  - queue_ns: -5 is outside the allowed range 0-60
+  - queue_ew: 'abc' is not a number
+exit code: 2
