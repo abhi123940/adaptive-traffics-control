@@ -63,12 +63,12 @@ Fixed-time plan   : 41.2 s NS (for comparison)
 
 | Member | Contribution |
 |--------|--------------|
-| Member D | `app.py` design and input validation |
-| Member B | Model loading and prediction path |
-| Member A | Batch CSV mode |
-| Member C | Run evidence and documentation |
+| Prem | `app.py` design and input validation |
+| Pranshu | Model loading and prediction path |
+| Team Leader | Batch CSV mode |
+| Sagar | Run evidence and documentation |
 
-> Replace with real names and real contributions before submitting.
+> Contributions are a draft assignment; the team should confirm them before submitting.
 
 ## Git actions
 
